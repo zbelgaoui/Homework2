@@ -15,8 +15,7 @@
         $error_message .= 'Investment must be a valid number.<br>'; 
     } else if ( $investment <= 0 ) {
         $error_message .= 'Investment must be greater than zero.<br>';
-    } else if ( $interest_rate > 15 ) {
-        $error_message .= 'Interest rate must be less than or equal to 15.<br>';
+
     }
     
     // validate interest rate
@@ -24,6 +23,8 @@
         $error_message .= 'Interest rate must be a valid number.<br>'; 
     } else if ( $interest_rate <= 0 ) {
         $error_message .= 'Interest rate must be greater than zero.<br>'; 
+     } else if ( $interest_rate > 15 ) {
+        $error_message .= 'Interest rate must be less than or equal to 15.<br>';
     } 
     
     // validate years
